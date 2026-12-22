@@ -4,21 +4,20 @@
 
 ## 💁‍♂️ About me
 
-- 💼 **Tech Consultant** at one of the "Big Four" professional services networks, **[PwC India]**.
+- 💼 **Sr. Software Engineer** at one of the "Big Four" professional services networks, **[PwC India]**.
 - 🏫 **B.Tech** in **ECE (Major)** and **CSE (Minor)** from a premier technical institute, **[BIT Mesra]**.
-- 🚀 Fields that interest me most include **Application Development, Artificial Intelligence and Blockchain**.
-- 👥 **Community Founder** of one of India's largest tech community - **25k+ developers** connected across the world.
-- 🏓 Outside of **Github**, catch me for a quick best of 5 in **Table Tennis** or a game of **Cards**.
-- 🤓 My hobbies are **Teaching/Mentoring, playing Video Games, Travelling to Cultural and Historical Places,** and **Listening to Music**.
+- 🚀 Fields that interest me most include **Application Development, Generative  and Agentic AI**.
+- 👥 **Community Founder** of India's largest tech community - **25k+ developers** connected across the world.
+- 🏓 Outside of **Github**, catch me for a quick best of 5 in **Table Tennis** or a game of **Chess**.
+- 🤓 My hobbies are **Teaching/Mentoring, playing Video Games, Travelling,** and **Watching web-series**.
 
 <hr>
 
 ## 🔗 Connect with Me
   
-[<img align="left" alt="Subham | Mail" width="80px" src="https://img.shields.io/badge/-Gmail-000000?logo=gmail&Color=0A66C2&style=flat-square" />][mail]
-[<img align="left" alt="Subham | LinkedIn" width="100px" src="https://img.shields.io/badge/-LinkedIn-000000?logo=linkedin&Color=0A66C2&style=flat-square" />][linkedin]
-[<img align="left" alt="Subham | Kaggle" width="88px" src="https://img.shields.io/badge/-Kaggle-000000?logo=kaggle&Color=0A66C2&style=flat-square" />][kaggle]
-[<img align="left" alt="Subham | HackerRank" width="127px" src="https://img.shields.io/badge/-HackerRank-000000?logo=hackerrank&Color=0A66C2&style=flat-square" />][hackerrank]
+[<img align="left" alt="Subham | LinkedIn" width="100px" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />][linkedin]
+[<img align="left" alt="Subham | Twitter" width="50px" src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" />][mail]
+[<img align="left" alt="Subham | Kaggle" width="90px" src="https://img.shields.io/badge/-Kaggle-000000?logo=kaggle&Color=0A66C2" />][kaggle]
 [<img align="left" alt="Subham | Discord" width="92px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2&style=flat-square" />][discord]
 <!-- https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg -->
 <br>
@@ -26,11 +25,13 @@
 
 ## 📜 Languages I know 
 
+<img align="left" width="65px" src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white" />
+<img align="left" width="100px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
+<img align="left" width="55px" src="https://img.shields.io/badge/-CSS-1572B6?logo=CSS3&Color=white&style=plastic" />
+<img align="left" width="80px" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" />
+<img align="center" width="105px" src="https://img.shields.io/badge/-MySQL-000000?logo=mysql&Color=white&style=plastic" />
 <img align="left" width="95px" src="https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=white&style=plastic" />
 <img align="left" width="75px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
-<img align="left" width="95px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
-<img align="left" width="70px" src="https://img.shields.io/badge/-CSS-1572B6?logo=CSS3&Color=white&style=plastic" />
-<img align="center" width="105px" src="https://img.shields.io/badge/-MySQL-000000?logo=mysql&Color=white&style=plastic" />
 
 <hr>
 
