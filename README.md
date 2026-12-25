@@ -12,54 +12,57 @@
 
 
 ## 🔗 Connect with Me
-  
-[<img align="left" alt="Subham | LinkedIn" width="95px" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />][linkedin]
-[<img align="left" alt="Subham | Twitter" width="44px" src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" />][mail]
-[<img align="left" alt="Subham | Kaggle" width="83px" src="https://img.shields.io/badge/-Kaggle-20BEFF?logo=kaggle&logoColor=fff" />][kaggle]
-[<img align="left" alt="Subham | Discord" width="88px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2" />][discord]
-<!-- https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg -->
+
+[<img alt="Subham | LinkedIn" width="95px" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />][linkedin]
+[<img alt="Subham | Twitter" width="44px" src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" />][mail]
+[<img alt="Subham | Kaggle" width="83px" src="https://img.shields.io/badge/-Kaggle-20BEFF?logo=kaggle&logoColor=fff" />][kaggle]
+[<img alt="Subham | Discord" width="88px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2" />][discord]
+
 <br/>
 
 ## 📜 Languages I know 
 
-<img align="left" width="65px" src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white&style=plastic" />
-<img align="left" width="95px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
-<img align="left" width="75px" src="https://img.shields.io/badge/-CSS-639?logo=css&logoColor=fff&style=plastic" />
-<img align="left" width="125px" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=plastic" />
-<img align="left" width="98px" src="https://img.shields.io/badge/-Python-3FCF8E?logo=Python&logoColor=white&style=plastic" />
-<img align="left" width="78px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
+<p>
+  <img width="65px" src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white&style=plastic" />
+  <img width="95px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
+  <img width="75px" src="https://img.shields.io/badge/-CSS-639?logo=css&logoColor=fff&style=plastic" />
+  <img width="125px" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=plastic" />
+  <img width="98px" src="https://img.shields.io/badge/-Python-3FCF8E?logo=Python&logoColor=white&style=plastic" />
+  <img width="78px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
+</p>
 
 <br/>
 
 ## 📖 Frameworks I work with
 
-<img align="left" width="85px" src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff&style=plastic" />
-<img align="left" width="115px" src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white&style=plastic" />
-<img align="left" width="105px" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=plastic" />
-<img align="left" width="140px" src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=plastic" />
-<img align="left" width="89px" src="https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=fff&style=plastic" />
-<img align="left" width="132px" src="https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white&style=plastic" />
-<img align="left" width="107px" src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=plastic" /><br><br />
-<img align="left" width="100px" src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB&style=plastic" />
+<p>
+  <img width="85px" src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff&style=plastic" />
+  <img width="115px" src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white&style=plastic" />
+  <img width="105px" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=plastic" />
+  <img width="140px" src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=plastic" />
+  <img width="89px" src="https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=fff&style=plastic" />
+  <img width="132px" src="https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white&style=plastic" />
+  <img width="107px" src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB&style=plastic" />
+</p>
 
 <br/>
 
 ## 🧰 Tools I use 
 
 <p>
-  <img align="left" width="160px" src="https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?logo=azure-devops-white&logoColor=fff&style=plastic" />
-  <img align="left" width="130px" src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff&style=plastic" />
-  <img align="left" width="70px" src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff&style=plastic" />
-  <img align="left" width="150px" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white&style=plastic" />
-  <img align="left" width="110px" src="https://custom-icon-badges.demolab.com/badge/VS%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white&style=plastic" />
-  <img align="left" width="100px" src="https://img.shields.io/badge/Cursor-000000?logo=cursor&style=plastic" />
-  <img align="left" width="90px" src="https://img.shields.io/badge/Bruno-F4AA41?logo=Bruno&logoColor=black&style=plastic" />
-  <br><br>
-  <img align="left" width="100px" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white&style=plastic" />
-  <img align="left" width="100px" src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=173647&style=plastic" />
-  <img align="left" width="100px" src="https://img.shields.io/badge/-Jupyter-000000?logo=jupyter&Color=white&style=plastic" />
-  <img align="left" width="160px" src="https://img.shields.io/badge/-Google%20Colab-000000?logo=google-colab&Color=white&style=plastic" />
-  <img align="left" width="90px" src="https://img.shields.io/badge/-MS%20Excel-217346?logo=microsoft-excel&Color=white&style=plastic" />
+  <img width="160px" src="https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?logo=azure-devops-white&logoColor=fff&style=plastic" />
+  <img width="130px" src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff&style=plastic" />
+  <img width="70px" src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff&style=plastic" />
+  <img width="150px" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white&style=plastic" />
+  <img width="110px" src="https://custom-icon-badges.demolab.com/badge/VS%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/Cursor-000000?logo=cursor&style=plastic" />
+  <img width="90px" src="https://img.shields.io/badge/Bruno-F4AA41?logo=Bruno&logoColor=black&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=173647&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/-Jupyter-000000?logo=jupyter&Color=white&style=plastic" />
+  <img width="160px" src="https://img.shields.io/badge/-Google%20Colab-000000?logo=google-colab&Color=white&style=plastic" />
+  <img width="90px" src="https://img.shields.io/badge/-MS%20Excel-217346?logo=microsoft-excel&Color=white&style=plastic" />
 </p>
 
 <br/>
@@ -77,14 +80,14 @@
 
 ## ML libraries I :heart:
 <p>
-  <img align="left" width="100px" src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&Color=white&style=plastic" />
-  <img align="left" width="100px" src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&Color=white&style=plastic" />
-  <img align="left" width="142px" src="https://img.shields.io/badge/-SciKit%20Learn-000000?logo=scikit-learn&Color=white&style=plastic" />
-  <!--<img align="left" width="90px" src="https://img.shields.io/badge/-Matplotlib-3F4F75?logo=matplot&Color=white&style=plastic" />-->
-  <img align="left" width="88px" src="https://img.shields.io/badge/-PlotLy-87CEEB?logo=plotly&Color=white&style=plastic" />
-  <img align="left" width="85px" src="https://img.shields.io/badge/-Keras-D00000?logo=keras&Color=white&style=plastic" />
-  <img align="left" width="110px" src="https://img.shields.io/badge/-OpenCV-1572B6?logo=opencv&Color=white&style=plastic" />
-  <img align="left" width="125px" src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&Color=white&style=plastic" />
+  <img width="100px" src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&Color=white&style=plastic" />
+  <img width="142px" src="https://img.shields.io/badge/-SciKit%20Learn-000000?logo=scikit-learn&Color=white&style=plastic" />
+  <!--<img width="90px" src="https://img.shields.io/badge/-Matplotlib-3F4F75?logo=matplot&Color=white&style=plastic" />-->
+  <img width="88px" src="https://img.shields.io/badge/-PlotLy-87CEEB?logo=plotly&Color=white&style=plastic" />
+  <img width="85px" src="https://img.shields.io/badge/-Keras-D00000?logo=keras&Color=white&style=plastic" />
+  <img width="110px" src="https://img.shields.io/badge/-OpenCV-1572B6?logo=opencv&Color=white&style=plastic" />
+  <img width="125px" src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff&style=plastic" />
 </p>
 <br>
 <hr>
@@ -102,6 +105,17 @@
     <img src="https://credly-readme-stats.onrender.com/api/carousel?username=thesuranaverse&card_width=800&badge_size=128&show_name=false&max_items=30&&theme=dark" alt="Credly overview card" />
   </a>
 </p>
+
+---
+
+### 🎨 Beyond the Code
+- 🎤 Organize and host community events in tech, mentor students and professionals/
+- 💪 Find fulfillment in playing table tennis 🏓 and exploring new cultures through travel ✈️
+- 🏋️‍♂️ Recently taken on challenges like 🏃‍♂️ marathon, 🚴‍♂️ cycling long distances, and ⛰️ adventurous treks.
+- 🌱 Volunteered for multiple corporate activities and NGOs, helping young kids with career guidance, advocating for climate change and installing cooking stoves in the villages of Sundarbans.
+
+### 🔭 Open to
+- Conversations and collaborations on App Development, Agentic AI, IoT systems and smart infrastructure.
  <!--
 <a href="https://www.credly.com/badges/f2044560-adde-4f39-8250-aec07b190ffd/public_url" target='_blank'><img width="75px" src='https://i.postimg.cc/Gm016ZRZ/intel-student-ambassador-program-iot-ambassador-level-1.png' border='0' alt='SUBHAM-SURANA-IOT-AMBASSADOR-LEVEL-1'/></a>
 <a href="https://www.credly.com/badges/b81ad27e-2762-4506-957f-5ead7d0c3fcb/public_url" target='_blank'><img width="75px" src='https://i.postimg.cc/Gm016ZRZ/intel-student-ambassador-program-iot-ambassador-level-1.png' border='0' alt='SUBHAM-SURANA-IOT-AMBASSADOR-LEVEL-1'/></a>
@@ -141,14 +155,14 @@
  <!--
 ### Languages and Tools:
 
-[<img align="left" alt="Python" width="34px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />][Python]
-[<img align="left" alt="C++" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" />][C++]
-[<img align="left" alt="SQL" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][SQL]
-[<img align="left" alt="TensorFlow" width="30px" src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" />][TensorFlow]
-[<img align="left" alt="MATLAB" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/matlab/matlab.png" />][MATLAB]
-[<img align="left" alt="Git" width="30px" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" />][Git]
-[<img align="left" alt="Sheets" width="33px" src="https://img.icons8.com/fluency/48/ffffff/google-sheets.png" />][Sheets]
-[<img align="left" alt="Excel" height="34px" width="31px" src="https://img.icons8.com/fluency/48/ffffff/microsoft-excel-2019.png" />][Excel]
+[<img alt="Python" width="34px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />][Python]
+[<img alt="C++" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" />][C++]
+[<img alt="SQL" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][SQL]
+[<img alt="TensorFlow" width="30px" src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" />][TensorFlow]
+[<img alt="MATLAB" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/matlab/matlab.png" />][MATLAB]
+[<img alt="Git" width="30px" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" />][Git]
+[<img alt="Sheets" width="33px" src="https://img.icons8.com/fluency/48/ffffff/google-sheets.png" />][Sheets]
+[<img alt="Excel" height="34px" width="31px" src="https://img.icons8.com/fluency/48/ffffff/microsoft-excel-2019.png" />][Excel]
 </p>
 <br />
 <br />
