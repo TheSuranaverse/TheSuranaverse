@@ -86,8 +86,6 @@
   <img width="125px" src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff&style=plastic" />
 </p>
 
-<hr>
-
 ## 🏆 Github Profile Trophy
 <p>
 <img width=800 src="https://hacked-github-stat-trophies.vercel.app/?username=TheSuranaverse&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" />
