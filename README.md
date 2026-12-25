@@ -1,6 +1,5 @@
 # Hi there👋, I'm [Subham](https://github.com/TheSuranaverse)!
 
-<hr>
 
 ## 💁‍♂️ About me
 
@@ -11,61 +10,82 @@
 - 🏓 Outside of **Github**, catch me for a quick best of 5 in **Table Tennis** or a game of **Chess**.
 - 🤓 My hobbies are **Teaching/Mentoring, playing Video Games, Travelling,** and **Watching web-series**.
 
-<hr>
 
 ## 🔗 Connect with Me
   
-[<img align="left" alt="Subham | LinkedIn" width="100px" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />][linkedin]
-[<img align="left" alt="Subham | Twitter" width="50px" src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" />][mail]
-[<img align="left" alt="Subham | Kaggle" width="90px" src="https://img.shields.io/badge/-Kaggle-000000?logo=kaggle&Color=0A66C2" />][kaggle]
-[<img align="left" alt="Subham | Discord" width="92px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2&style=flat-square" />][discord]
+[<img align="left" alt="Subham | LinkedIn" width="95px" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />][linkedin]
+[<img align="left" alt="Subham | Twitter" width="44px" src="https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white" />][mail]
+[<img align="left" alt="Subham | Kaggle" width="83px" src="https://img.shields.io/badge/-Kaggle-20BEFF?logo=kaggle&logoColor=fff" />][kaggle]
+[<img align="left" alt="Subham | Discord" width="88px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2" />][discord]
 <!-- https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg -->
-<br>
-<hr>
+<br/>
 
 ## 📜 Languages I know 
 
-<img align="left" width="65px" src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white" />
-<img align="left" width="100px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
-<img align="left" width="55px" src="https://img.shields.io/badge/-CSS-1572B6?logo=CSS3&Color=white&style=plastic" />
-<img align="left" width="80px" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" />
-<img align="center" width="105px" src="https://img.shields.io/badge/-MySQL-000000?logo=mysql&Color=white&style=plastic" />
-<img align="left" width="95px" src="https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=white&style=plastic" />
-<img align="left" width="75px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
+<img align="left" width="65px" src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white&style=plastic" />
+<img align="left" width="95px" src="https://img.shields.io/badge/-HTML5-13324B?logo=html5&Color=white&style=plastic" />
+<img align="left" width="75px" src="https://img.shields.io/badge/-CSS-639?logo=css&logoColor=fff&style=plastic" />
+<img align="left" width="125px" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=plastic" />
+<img align="left" width="98px" src="https://img.shields.io/badge/-Python-3FCF8E?logo=Python&logoColor=white&style=plastic" />
+<img align="left" width="78px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
 
-<hr>
+<br/>
 
-## 📖 Frameworks I study
+## 📖 Frameworks I work with
 
-<img align="left" width="145px" src="https://img.shields.io/badge/-TensorFlow-000000?logo=tensorflow&Color=white&style=plastic" />
-<img align="left" width="110px" src="https://img.shields.io/badge/-PyTorch-000000?logo=pytorch&Color=white&style=plastic" />
+<img align="left" width="85px" src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff&style=plastic" />
+<img align="left" width="115px" src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white&style=plastic" />
+<img align="left" width="105px" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=plastic" />
+<img align="left" width="140px" src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=plastic" />
+<img align="left" width="89px" src="https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=fff&style=plastic" />
+<img align="left" width="132px" src="https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white&style=plastic" />
+<img align="left" width="107px" src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=plastic" /><br><br />
+<img align="left" width="100px" src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB&style=plastic" />
 
-<br>
-<hr>
+<br/>
 
 ## 🧰 Tools I use 
 
-<img align="left" width="100px" src="https://img.shields.io/badge/-VS%20Code-007ACC?logo=visual-studio-code&Color=white&style=plastic" />
-<img align="left" width="110px" src="https://img.shields.io/badge/-Anaconda-006643?logo=anaconda&Color=white&style=plastic" />
-<img align="left" width="100px" src="https://img.shields.io/badge/-Jupyter-000000?logo=jupyter&Color=white&style=plastic" />
-<img align="left" width="130px" src="https://img.shields.io/badge/-Spyder%20IDE-FF0000?logo=spyder-ide&Color=white&style=plastic" />
-<img align="left" width="160px" src="https://img.shields.io/badge/-Google%20Colab-000000?logo=google-colab&Color=white&style=plastic" />
-<img align="left" width="110px" src="https://img.shields.io/badge/-Tableau-000000?logo=tableau&Color=white&style=plastic" /><br><br />
-<img align="left" width="110px" src="https://img.shields.io/badge/-MS%20Excel-217346?logo=microsoft-excel&Color=white&style=plastic" />
+<p>
+  <img align="left" width="160px" src="https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?logo=azure-devops-white&logoColor=fff&style=plastic" />
+  <img align="left" width="130px" src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff&style=plastic" />
+  <img align="left" width="70px" src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff&style=plastic" />
+  <img align="left" width="150px" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white&style=plastic" />
+  <img align="left" width="110px" src="https://custom-icon-badges.demolab.com/badge/VS%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white&style=plastic" />
+  <img align="left" width="100px" src="https://img.shields.io/badge/Cursor-000000?logo=cursor&style=plastic" />
+  <img align="left" width="90px" src="https://img.shields.io/badge/Bruno-F4AA41?logo=Bruno&logoColor=black&style=plastic" />
+  <br><br>
+  <img align="left" width="100px" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white&style=plastic" />
+  <img align="left" width="100px" src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=173647&style=plastic" />
+  <img align="left" width="100px" src="https://img.shields.io/badge/-Jupyter-000000?logo=jupyter&Color=white&style=plastic" />
+  <img align="left" width="160px" src="https://img.shields.io/badge/-Google%20Colab-000000?logo=google-colab&Color=white&style=plastic" />
+  <img align="left" width="90px" src="https://img.shields.io/badge/-MS%20Excel-217346?logo=microsoft-excel&Color=white&style=plastic" />
+</p>
 
-<br>
-<hr>
+<br/>
+
+## 🌩️ Databases & Cloud I deploy
+<p>
+  <img src="https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white&style=plastic" alt="AWS"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white&style=plastic" alt="Microsoft Azure"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white&style=plastic" alt="Google Tink"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&style=plastic" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&style=plastic" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white&style=plastic" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Redis-%23DD0031.svg?logo=redis&logoColor=white&style=plastic" alt="Redis"/>
+</p>
 
 ## ML libraries I :heart:
-
-<img align="left" width="100px" src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&Color=white&style=plastic" />
-<img align="left" width="100px" src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&Color=white&style=plastic" />
-<img align="left" width="150px" src="https://img.shields.io/badge/-SciKit%20Learn-000000?logo=scikit-learn&Color=white&style=plastic" />
-<!--<img align="left" width="90px" src="https://img.shields.io/badge/-Matplotlib-3F4F75?logo=matplot&Color=white&style=plastic" />-->
-<img align="left" width="90px" src="https://img.shields.io/badge/-PlotLy-87CEEB?logo=plotly&Color=white&style=plastic" />
-<img align="left" width="90px" src="https://img.shields.io/badge/-Keras-D00000?logo=keras&Color=white&style=plastic" />
-<img align="left" width="110px" src="https://img.shields.io/badge/-OpenCV-1572B6?logo=opencv&Color=white&style=plastic" />
-
+<p>
+  <img align="left" width="100px" src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&Color=white&style=plastic" />
+  <img align="left" width="100px" src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&Color=white&style=plastic" />
+  <img align="left" width="142px" src="https://img.shields.io/badge/-SciKit%20Learn-000000?logo=scikit-learn&Color=white&style=plastic" />
+  <!--<img align="left" width="90px" src="https://img.shields.io/badge/-Matplotlib-3F4F75?logo=matplot&Color=white&style=plastic" />-->
+  <img align="left" width="88px" src="https://img.shields.io/badge/-PlotLy-87CEEB?logo=plotly&Color=white&style=plastic" />
+  <img align="left" width="85px" src="https://img.shields.io/badge/-Keras-D00000?logo=keras&Color=white&style=plastic" />
+  <img align="left" width="110px" src="https://img.shields.io/badge/-OpenCV-1572B6?logo=opencv&Color=white&style=plastic" />
+  <img align="left" width="125px" src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff&style=plastic" />
+</p>
 <br>
 <hr>
 
@@ -74,17 +94,23 @@
 <img width=800 src="https://github-profile-trophy-orcin-eta.vercel.app/?username=TheSuranaverse&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" />
 </p>
 
-<hr>  
     
-## 📛 Badges
+## 📛 Certifications & Authority (Wall of Proof)
 
+<p align="center">
+  <a href="https://www.credly.com/users/thesuranaverse/badges">
+    <img src="https://credly-readme-stats.onrender.com/api/carousel?username=thesuranaverse&card_width=800&badge_size=128&show_name=false&max_items=30&&theme=dark" alt="Credly overview card" />
+  </a>
+</p>
+ <!--
+<a href="https://www.credly.com/badges/f2044560-adde-4f39-8250-aec07b190ffd/public_url" target='_blank'><img width="75px" src='https://i.postimg.cc/Gm016ZRZ/intel-student-ambassador-program-iot-ambassador-level-1.png' border='0' alt='SUBHAM-SURANA-IOT-AMBASSADOR-LEVEL-1'/></a>
 <a href="https://www.credly.com/badges/b81ad27e-2762-4506-957f-5ead7d0c3fcb/public_url" target='_blank'><img width="75px" src='https://i.postimg.cc/Gm016ZRZ/intel-student-ambassador-program-iot-ambassador-level-1.png' border='0' alt='SUBHAM-SURANA-IOT-AMBASSADOR-LEVEL-1'/></a>
 <a href='https://postimg.cc/Sjf42Wnc' target='_blank'><img width="75px" src='https://i.postimg.cc/Sjf42Wnc/SUBHAM-SURANA-AI-AWARE-BADGE.png' border='0' alt='SUBHAM-SURANA-AI-AWARE-BADGE'/></a>
 <a href='https://postimg.cc/PC60byH8' target='_blank'><img width="75px" src='https://i.postimg.cc/PC60byH8/SUBHAM-SURANA-AI-APPRECIATE-BADGE.png' border='0' alt='SUBHAM-SURANA-AI-APPRECIATE-BADGE'/></a>
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E763AF51A6088A54F03F2274D11B0958CB157D4DA13612311D45C1E7FD322FB9"><img width="190px" src="https://iili.io/BPHa95P.jpg" alt="BPHa95P.jpg" border="0"></a>
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=AEF8D70B1E096F4EB0C7EA4EC5F7318D4D65E7620C3F63D6D541F86214DAC0AF"><img width="190px" src="https://iili.io/BPHAytj.jpg" alt="BPHAytj.jpg" border="0"></a>
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=8F6801A136AB5A38D1E1262DE106D28B0402CF2773F945924B87D8D57B6734E9"><img width="190px" src="https://iili.io/BPHaMhu.jpg" alt="BPHaMhu.jpg" border="0"></a>
-
+-->
 
 
  <!--
