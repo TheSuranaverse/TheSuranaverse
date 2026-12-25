@@ -18,7 +18,6 @@
 [<img alt="Subham | Kaggle" width="83px" src="https://img.shields.io/badge/-Kaggle-20BEFF?logo=kaggle&logoColor=fff" />][kaggle]
 [<img alt="Subham | Discord" width="88px" src="https://img.shields.io/badge/-Discord-000000?logo=discord&Color=0A66C2" />][discord]
 
-<br/>
 
 ## 📜 Languages I know 
 
@@ -31,7 +30,6 @@
   <img width="78px" src="https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&Color=white&style=plastic" />
 </p>
 
-<br/>
 
 ## 📖 Frameworks I work with
 
@@ -46,7 +44,6 @@
   <img width="100px" src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB&style=plastic" />
 </p>
 
-<br/>
 
 ## 🧰 Tools I use 
 
@@ -65,7 +62,6 @@
   <img width="90px" src="https://img.shields.io/badge/-MS%20Excel-217346?logo=microsoft-excel&Color=white&style=plastic" />
 </p>
 
-<br/>
 
 ## 🌩️ Databases & Cloud I deploy
 <p>
@@ -89,12 +85,12 @@
   <img width="110px" src="https://img.shields.io/badge/-OpenCV-1572B6?logo=opencv&Color=white&style=plastic" />
   <img width="125px" src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff&style=plastic" />
 </p>
-<br>
+
 <hr>
 
 ## 🏆 Github Profile Trophy
 <p>
-<img width=800 src="https://github-profile-trophy-orcin-eta.vercel.app/?username=TheSuranaverse&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" />
+<img width=800 src="https://hacked-github-stat-trophies.vercel.app/?username=TheSuranaverse&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" />
 </p>
 
     
